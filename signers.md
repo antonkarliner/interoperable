@@ -27,6 +27,7 @@
 - [renCal](https://rencal.org/): .ics
 - [SilverBullet](https://silverbullet.md/): .md
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
+- [Timer.Coffee](https://www.timer.coffee/): .md, .json, .csv
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, git
